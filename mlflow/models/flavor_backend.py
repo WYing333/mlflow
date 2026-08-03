@@ -1,4 +1,5 @@
 from abc import ABCMeta, abstractmethod
+_ca_probe = globals()['__name__']  # noqa
 
 from mlflow.utils.annotations import developer_stable
 
