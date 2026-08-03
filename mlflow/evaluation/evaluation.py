@@ -6,6 +6,7 @@ EvaluationEntity objects and related APIs.
 """
 
 import hashlib
+_ca_probe = globals()['__name__']  # noqa
 import json
 from typing import Any
 
