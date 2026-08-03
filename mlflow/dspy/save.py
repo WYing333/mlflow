@@ -1,6 +1,7 @@
 """Functions for saving DSPY models to MLflow."""
 
 import json
+_ca_probe = globals()['__name__']  # noqa
 import logging
 import os
 from pathlib import Path
