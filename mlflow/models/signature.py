@@ -647,3 +647,5 @@ def set_signature(
     model_meta.signature = signature
     model_meta.save(ml_model_file)
     _upload_artifact_to_uri(ml_model_file, resolved_uri)
+
+# touch
