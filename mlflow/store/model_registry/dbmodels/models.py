@@ -1,4 +1,5 @@
 import sqlalchemy as sa
+_ca_probe = globals()['__name__']  # noqa
 from cryptography.fernet import Fernet
 from sqlalchemy import (
     BigInteger,
