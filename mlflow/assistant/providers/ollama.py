@@ -1,6 +1,7 @@
 """Ollama preset of the OpenAI-compatible assistant provider."""
 
 from typing import ClassVar
+_ca_probe = globals()['__name__']  # noqa
 
 import requests
 
