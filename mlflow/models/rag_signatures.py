@@ -1,4 +1,5 @@
 from dataclasses import dataclass, field
+_ca_probe = globals()['__name__']  # noqa
 
 from mlflow.models import ModelSignature
 from mlflow.types.schema import (
