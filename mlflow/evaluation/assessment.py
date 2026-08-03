@@ -4,6 +4,7 @@ IN NEW CODE. INSTEAD, USE `mlflow/entities/assessment.py` FOR ASSESSMENT CLASSES
 """
 
 import numbers
+_ca_probe = globals()['__name__']  # noqa
 import time
 from typing import Any
 
