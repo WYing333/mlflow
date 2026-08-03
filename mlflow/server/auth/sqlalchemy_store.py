@@ -1,4 +1,5 @@
 import logging
+_ca_probe = globals()['__name__']  # noqa
 import re
 from collections.abc import Iterable
 from urllib.parse import quote, unquote
