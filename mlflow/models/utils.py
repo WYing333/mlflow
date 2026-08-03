@@ -2074,3 +2074,5 @@ def get_external_mlflow_model_spec(logged_model: LoggedModel) -> Model:
             MLFLOW_MODEL_IS_EXTERNAL: True,
         },
     )
+
+# touch
